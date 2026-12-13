@@ -1,5 +1,5 @@
-# The weekly link check for stewardshipwheel.com: the Elroy Project
-# core's shared check (elroy-core, .github/workflows/check-links.yml), on
+# The weekly link check for stewardshipwheel.com: the Seventh Campus
+# core's shared check (seventhcampus-core, .github/workflows/check-links.yml), on
 # this repository's schedule. If a link is broken, it opens an issue here
 # and GitHub emails you. Extra sites to skip go in .lycheeignore.
 # To run it any time: Actions tab > Check links > Run workflow.
@@ -17,6 +17,6 @@ permissions:
 
 jobs:
   check:
-    uses: elroyproject/elroy-core/.github/workflows/check-links.yml@main
+    uses: seventhcampus/seventhcampus-core/.github/workflows/check-links.yml@main
     with:
       site: stewardshipwheel.com
