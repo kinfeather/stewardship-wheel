@@ -1,8 +1,8 @@
 /* ==========================================================================
    THE STEWARDSHIP WHEEL: fills in the words and draws the wheel
    ==========================================================================
-   The wheel, the colors, and their words come from the Elroy Project core
-   (through elroy-core.js), so the Wheel matches every other Elroy Project
+   The wheel, the colors, and their words come from the Seventh Campus core
+   (through seventhcampus-core.js), so the Wheel matches every other Seventh Campus
    site word for word. The page's own words are in wheel-text.js.
 
      data-wheel-text="short"     -> a line from WHEEL_TEXT ("how.title"
@@ -16,11 +16,11 @@
                                     read it" and "Why a wheel?" aside
      ?color=green                -> opens with Green's card showing (an
                                     archetype works too: ?color=connector)
-     id="by", id="siteFoot"      -> the "from Elroy Project" tag and the
+     id="by", id="siteFoot"      -> the "from Seventh Campus" tag and the
                                     shared footer
    ========================================================================== */
 
-import { PROJECTS, ownerLink, resolveColor, renderWheel } from "./elroy-core.js";
+import { PROJECTS, ownerLink, resolveColor, renderWheel } from "./seventhcampus-core.js";
 import { WHEEL_TEXT, renderFoot } from "./wheel-text.js";
 
 document.querySelectorAll("[data-wheel-text]").forEach(el => {

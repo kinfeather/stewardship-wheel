@@ -2,8 +2,8 @@
    THE STEWARDSHIP WHEEL: its own look
    ==========================================================================
    The brand colors, shades, header, footer, pills, buttons, the color
-   card, and the FAQ's content cards all come from the Elroy Project core
-   (core.elroyproject.com/v1/atlas.css), and the wheel styles itself. This
+   card, and the FAQ's content cards all come from the Seventh Campus core
+   (core.seventhcampus.com/v1/atlas.css), and the wheel styles itself. This
    file holds only the Wheel page's layout.
    ========================================================================== */
 
@@ -129,7 +129,7 @@
     }
 }
 
-/* "from Elroy Project" under the title: its look comes from the core;
+/* "from Seventh Campus" under the title: its look comes from the core;
    the Wheel sets its spacing and bolds the name. */
 .page-header .by {
   margin: -0.6rem 0 0;
