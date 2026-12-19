@@ -2,7 +2,7 @@
    THE WHEEL'S WORDS
    ==========================================================================
    Everything the Wheel page says, apart from the colors, their words,
-   and the card (those come from the Seventh Campus core). Written to the
+   and the card (those come from the Kinfeather core). Written to the
    core's VOICE.md.
 
      short   The paragraph beside the wheel.
@@ -13,11 +13,11 @@
      label   What screen readers hear for the wheel as a whole.
 
    renderFoot() draws the footer every page here shares: links to the
-   Wheel and the Trail, then the Seventh Campus footer. Every name and
+   Wheel and the Trail, then the Kinfeather footer. Every name and
    address in it comes from the core.
    ========================================================================== */
 
-import { PROJECTS, renderSiteFoot } from "./seventhcampus-core.js";
+import { PROJECTS, renderSiteFoot } from "./kinfeather-core.js";
 
 export const WHEEL_TEXT = {
   short: "The Stewardship Wheel is an interactive tool that can be used to identify the mental, emotional, and practical strengths you use to care for the world around you.",

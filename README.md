@@ -7,14 +7,14 @@ Earth, each with its archetype (like the Connector or the Navigator) and
 three words for how it helps. Tap a color to read its card, then take its
 trail on the Climate Trailway.
 
-A project of **Seventh Campus**. Live at **https://stewardshipwheel.com**.
+A project of **Kinfeather**. Live at **https://stewardshipwheel.com**.
 
 * **Creator:** Heather Succio
 * **Status:** Restored November 2026
 
 The wheel itself, the colors and their words, the card, the look, the
-owner, and the footer come from the **Seventh Campus core** (the seventhcampus-core
-repository, served at core.seventhcampus.com/v1/). How every Seventh Campus
+owner, and the footer come from the **Kinfeather core** (the kinfeather-core
+repository, served at core.kinfeather.com/v1/). How every Kinfeather
 site writes and looks is in the core's **VOICE.md**. This README covers
 only what the Wheel adds.
 
@@ -29,7 +29,7 @@ only what the Wheel adds.
 | stewardshipwheel.com/wheel-faq.html | The Wheel FAQ |
 
 To download the whole wheel as a PNG or SVG, use the brand page in the
-core: **core.seventhcampus.com/v1/**.
+core: **core.kinfeather.com/v1/**.
 
 ## Files
 
@@ -41,7 +41,7 @@ core: **core.seventhcampus.com/v1/**.
 | `wheel.css` | The Wheel page's layout |
 | `wheel-faq.html` | The Wheel FAQ |
 | `foot.js` | The FAQ's and 404 page's links and footer |
-| `seventhcampus-core.js` | **The one place the code names the core's address** |
+| `kinfeather-core.js` | **The one place the code names the core's address** |
 | `images/` | The Wheel's icon (the six colors in a ring), and `share.jpg`, the picture shown when the site or this repository is shared |
 | `404.html` | "Page not found", with the shared footer |
 | `CNAME`, `.nojekyll` | The site's address, and "serve every file as it is" |
@@ -50,7 +50,7 @@ core: **core.seventhcampus.com/v1/**.
 ## Making common changes
 
 * **The Wheel's own words:** edit `wheel-text.js`.
-* **The FAQ:** edit `wheel-faq.html`. Links to other Seventh Campus sites
+* **The FAQ:** edit `wheel-faq.html`. Links to other Kinfeather sites
   use `data-project` (`<a data-project="trailway">`), so their addresses
   come from the core.
 * **The wheel, the colors, the card, or the footer:** change them in the
@@ -82,14 +82,14 @@ python3 -m http.server
 ```
 
 Then visit `http://localhost:8000/`. The page needs an internet connection,
-since the core loads from core.seventhcampus.com.
+since the core loads from core.kinfeather.com.
 
 ## History
 
 The Wheel first lived on climatecolor.com, then at stewardshipwheel.com as
 the Stewardship Wheel, and retired in October 2026. It was restored in
 November 2026 from two archives as the Climate Color Wheel, at
-climatecolorwheel.com, and its wheel, card, and globe moved into the Seventh
-Campus core so every site shares one copy. In December 2026 it took back
+climatecolorwheel.com, and its wheel, card, and globe moved into the Kinfeather
+core so every site shares one copy. In December 2026 it took back
 its original name, the Stewardship Wheel, and its original address,
 stewardshipwheel.com, since the name speaks to its full breadth.
